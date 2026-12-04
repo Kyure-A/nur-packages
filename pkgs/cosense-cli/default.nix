@@ -8,11 +8,11 @@
 
 stdenvNoCC.mkDerivation rec {
   pname = "cosense-cli";
-  version = "1.4.6";
+  version = "1.20.1";
 
   src = fetchurl {
     url = "https://registry.npmjs.org/@helpfeel/cosense-cli/-/cosense-cli-${version}.tgz";
-    hash = "sha256-dE6e2nbUdXABnhMy82tvluHmMN5KLpwr904+gszCq0g=";
+    hash = "sha256-PskjGy64l7ey8UGy6Bpg7cawjNfDHHbxCkdOvBKLOQg=";
   };
 
   sourceRoot = "package";
