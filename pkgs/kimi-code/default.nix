@@ -8,11 +8,11 @@
 
 stdenvNoCC.mkDerivation rec {
   pname = "kimi-code";
-  version = "0.19.0";
+  version = "2.11.0";
 
   src = fetchurl {
     url = "https://registry.npmjs.org/@moonshot-ai/kimi-code/-/kimi-code-${version}.tgz";
-    hash = "sha256-ZqDUCw4M9k+2tEnPI7RFbrgczn+aIi27s0rORgfdV58=";
+    hash = "sha256-31l8vt2uo6G07jcN2y9awLkD1exBnpPMglmnkQonQ30=";
   };
 
   sourceRoot = "package";
