@@ -5,15 +5,15 @@
 }:
 
 let
-  version = "0.2.3";
+  version = "0.2.29";
   releases = {
     aarch64-darwin = {
       url = "https://github.com/Lampese/codex-switcher/releases/download/v${version}/Codex.Switcher_aarch64.app.tar.gz";
-      hash = "sha256-R/+BnhdSa4w3GAjZoqHPht50zvNauwtS/27fMjYX9ck=";
+      hash = "sha256-DvfK1dEgj85QgzQm8PIu0Oz6da8cyYnrpmG6OLHdL9Q=";
     };
     x86_64-darwin = {
       url = "https://github.com/Lampese/codex-switcher/releases/download/v${version}/Codex.Switcher_x64.app.tar.gz";
-      hash = "sha256-oS5+dbHk0TP9wugLncHeKvF0RHUAaUrrwFyJP7a9wAI=";
+      hash = "sha256-7MO1WG3Sodz6UYVg90gm/1ftd7anAgCO2UqBqKSzhW8=";
     };
   };
 
